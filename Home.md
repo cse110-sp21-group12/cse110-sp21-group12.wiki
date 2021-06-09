@@ -21,10 +21,9 @@ Here is a reference to our [README](https://github.com/cse110-sp21-group12/cse11
   - ISSUE_TEMPLATE/ - _Create templates for Github issues_
   - workflows/ - _Code to generate jsDocs_
 - admin/
-  - branding/
-  - cipipline/
-  - meetings/
-  - rules/
+  - branding/ _Team photos and bullet journal features_
+  - cipipline/ _CI/CD Pipeline_
+  - meetings/ _All standup and meeting notes_
   - misc/ _Team rules and signature_
   - videos/ _Team status and intro videos_
 - mil-notes/ _How-to notes for implementation and misc_
