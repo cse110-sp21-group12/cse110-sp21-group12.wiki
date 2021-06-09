@@ -5,8 +5,8 @@ Here is a reference to our [README](https://github.com/cse110-sp21-group12/cse11
 ## Directory Structure Information
 
 ### Repository Table of Contents
-- .github/                
-  - ISSUE_TEMPLATE/       // Create templates for Github issues
+- .github/
+  - ISSUE_TEMPLATE/ - Create templates for Github issues
   - workflows/
 - admin/
   - branding/
@@ -17,14 +17,14 @@ Here is a reference to our [README](https://github.com/cse110-sp21-group12/cse11
   - videos/
 - mil-notes/
 - source/
-  - DailyOverview/
-  - Images/
-  - Index/
-  - Login/
-  - MonthlyOverview/
-  - YearlyOverview/
-  - Backend/
-  - Tests/
+  - DailyOverview/ - _All code for daily overview page_
+  - Images/ - _Images used for code_
+  - Index/ - _Code for index page_
+  - Login/ - _Code for login page_
+  - MonthlyOverview/ - _Code for monthly overview page_
+  - YearlyOverview/ - _Code for yearly overview page_
+  - Backend/ - _Code for backend functions_
+  - Tests/ - _Code for testing functions
 - specs/
   - adr/
   - brainstorm/
