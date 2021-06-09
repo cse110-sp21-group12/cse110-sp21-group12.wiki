@@ -19,7 +19,7 @@ This action serves to make lint/styles checks and automatically fix them. We are
 
 
 ### Diagram of pipeline
-![picture of pipeline](cse110-sp21-group12/admin/cipipeline/phase1.png)
+![picture of pipeline](https://github.com/cse110-sp21-group12/cse110-sp21-group12/blob/main/admin/cipipeline/phase1.drawio.png)
 
 
 ### Things to do
