@@ -5,8 +5,8 @@ Here is a reference to our [README](https://github.com/cse110-sp21-group12/cse11
 ## Directory Structure Information
 
 ### Repository Table of Contents
-- .github/
-  - ISSUE_TEMPLATE/
+- .github/                
+  - ISSUE_TEMPLATE/       // Create templates for Github issues
   - workflows/
 - admin/
   - branding/
