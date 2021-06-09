@@ -26,5 +26,5 @@ This action serves to make lint/styles checks and automatically fix them. We are
 - We tried [codefactor.io](https://codefactor.io/) to get out code graded, but we are running into problems where complains about our style that we defined in our prettier and eslint. Either we:
   -  try to configure codefactor with our own styling (not sure if possible)
   -  change our styling to match what codefactor likes (not ideal)
-  -  look for other checkers (websites such as [codacy](https://codacy.com/pricing/)), possibly [codeclimate](https://codeclimate.com.)
+  -  look for other checkers (websites such as [codacy](https://codacy.com/)), possibly [codeclimate](https://codeclimate.com.)
 - Implement some unit testing framework such as [jestjs.io](https://jestjs.io/)
