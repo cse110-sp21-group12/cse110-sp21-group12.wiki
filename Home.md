@@ -19,16 +19,16 @@ Here is a reference to our [README](https://github.com/cse110-sp21-group12/cse11
 ### Repository Table of Contents
 - .github/
   - ISSUE_TEMPLATE/ - _Create templates for Github issues_
-  - workflows/
+  - workflows/ - _Code to generate jsDocs_
 - admin/
   - branding/
   - cipipline/
   - meetings/
   - rules/
-  - misc/
-  - videos/
-- mil-notes/
-- source/
+  - misc/ _Team rules and signature_
+  - videos/ _Team status and intro videos_
+- mil-notes/ _How-to notes for implementation and misc_
+- source/ _Source code for Bullet Journal_
   - DailyOverview/ - _All code for daily overview page_
   - Images/ - _Images used for code_
   - Index/ - _Code for index page_
