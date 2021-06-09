@@ -39,3 +39,9 @@ Our website uses static HTML pages instead of routing (a SPA application). Our b
 ## Creating Issues
 
 When requesting features or bugs, use the provided issue templates and labels.
+
+
+## Onboarding
+
+First clone the repo, you may also set up Prettier and eslint on your development environment. Run `npm install` in the project root directory to install development packages. Styling will mostly be taken care of via GitHub actions. Using a localhost http server (such as LiveServer or a python server) you can view the site. The IndexDB database will be connected as long as you use a supporting browser. 
+
