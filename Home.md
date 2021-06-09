@@ -24,7 +24,7 @@ Here is a reference to our [README](https://github.com/cse110-sp21-group12/cse11
   - MonthlyOverview/ - _Code for monthly overview page_
   - YearlyOverview/ - _Code for yearly overview page_
   - Backend/ - _Code for backend functions_
-  - Tests/ - _Code for testing functions
+  - Tests/ - _Code for testing functions_
 - specs/
   - adr/
   - brainstorm/
