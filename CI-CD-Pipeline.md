@@ -1,4 +1,4 @@
-## pipelines phase 1 status
+# pipelines phase 1 status
 
 The pipeline at the moment consists of 2 separate actions:
 
@@ -28,3 +28,6 @@ This action serves to make lint/styles checks and automatically fix them. We are
   -  change our styling to match what codefactor likes (not ideal)
   -  look for other checkers (websites such as [codacy](https://codacy.com/)), possibly [codeclimate](https://codeclimate.com.)
 - Implement some unit testing framework such as [jestjs.io](https://jestjs.io/)
+
+
+# pipelines phase 2 status
