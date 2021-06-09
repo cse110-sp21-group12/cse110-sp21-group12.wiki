@@ -23,8 +23,8 @@ This action serves to make lint/styles checks and automatically fix them. We are
 
 
 ### Things to do
-- We tried [codefactor.io](codefactor.io) to get out code graded, but we are running into problems where complains about our style that we defined in our prettier and eslint. Either we:
+- We tried [codefactor.io](https://codefactor.io/) to get out code graded, but we are running into problems where complains about our style that we defined in our prettier and eslint. Either we:
   -  try to configure codefactor with our own styling (not sure if possible)
   -  change our styling to match what codefactor likes (not ideal)
-  -  look for other checkers (websites such as [codeacy](codeacy.com/pricing)), possibly [codeclimate](codeclimate.com)
-- Implement some unit testing framework such as [jestjs.io](jestjs.io)
+  -  look for other checkers (websites such as [codeacy](https://codeacy.com/pricing/)), possibly [codeclimate](https://codeclimate.com.)
+- Implement some unit testing framework such as [jestjs.io](https://jestjs.io/)
