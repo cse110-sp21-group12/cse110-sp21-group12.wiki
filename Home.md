@@ -6,7 +6,7 @@ Here is a reference to our [README](https://github.com/cse110-sp21-group12/cse11
 
 ### Repository Table of Contents
 - .github/
-  - ISSUE_TEMPLATE/ - Create templates for Github issues
+  - ISSUE_TEMPLATE/ - _Create templates for Github issues_
   - workflows/
 - admin/
   - branding/
