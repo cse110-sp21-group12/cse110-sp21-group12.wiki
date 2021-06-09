@@ -53,3 +53,15 @@ The pipeline at the moment consists of four separate jobs, contained within two 
 
 ### Pipeline logic
 - The jest and jest-puppeteer tests are called whenever `lint.yml`'s job is run. Consult Phase 1 for more details.
+
+# Final Pipeline status
+
+We have 3 different workflows `docs.yml`, `testing.yml`, and `lint.yml`.
+ - `docs.yml` - generates jsDocs documentation and pushes them to another public repo's github pages (as described in "Documentation and Conventions"). 
+     - Only run on push to `main`
+ - `testing.yml` - runs automated puppeteer tests on the github pages that is being deployed
+     - Only run on push to `testing`
+ - `lint.yml` - runs automated style and lint checkers (eslint and prettier) and auto-fixes errors in a separate automated commit 
+     - Run on push to any branch (including issue-branches!)
+
+Additionally we have [codefactor](https://www.codefactor.io/) analyzing our branches (`main`, `development`, and `testing`) separately for issues. 
