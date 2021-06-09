@@ -37,7 +37,7 @@ This action serves to make lint/styles checks and automatically fix them. We are
 The pipeline at the moment consists of four separate jobs, contained within two separate Github Actions:
 
 ### `docs.yml`
-- unchanged from phase 1, I think
+- unchanged from phase 1
 
 ### `lint.yml`
 - The action is called as it was previously
