@@ -13,6 +13,8 @@ Files hould be named `[PageName].html`, `[PageName]Styles.css`, and `[PageName]J
 
 Each branch (excluding "main", "development", "testing") should be linked with a corresponding Github issue via its name. The general format is `[brief description of issue]-I[issue number]` eg (`notesNewline-I118`). The brief description is written in camel case.
 
+Issue branches should be branched off `development`.
+
 ### Code Styling
 
 * camelCase naming for variables and functions
@@ -29,7 +31,11 @@ We agreed to all use *camelCase* for naming, and file names will be in capital l
 In the `source` directory, we have folders for each page, and each folder will contain their own files. If we end up having global css properties, then perhaps we will have a stylesheet in `source/` that other pages can reference. 
 
 
-
 ## Technology Choices
 
 Our website uses static HTML pages instead of routing (a SPA application). Our backend is client side via [IndexDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API).
+
+
+## Creating Issues
+
+When requesting features or bugs, use the provided issue templates and labels.
