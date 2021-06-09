@@ -34,6 +34,8 @@ This action serves to make lint/styles checks and automatically fix them. We are
 
 # pipelines phase 2 status
 
+[Demo recording for phase 2 pipeline](https://github.com/cse110-sp21-group12/cse110-sp21-group12/blob/main/admin/cipipeline/demoRecording2.mp4)
+
 The pipeline at the moment consists of four separate jobs, contained within two separate Github Actions:
 
 ### `docs.yml`
