@@ -12,19 +12,19 @@ This action serves to generated jsDoc documentaion of the development branch. De
 
 ### `lint.yml`
 - tiggers on push and pull request to ANY branch
-This action serves to make lint/styles checks and automatically fix them. We are using eslint for linting and prettier for styling. `.eslint.json` and `.prettierrc.js` outlines our styling choices. When the action is triggered, it does the follwoing: 
+This action serves to make lint/styles checks and automatically fix them. We are using eslint for linting and prettier for styling. `.eslint.json` and `.prettierrc.js` outlines our styling choices. When the action is triggered, it does the following: 
 1. Checks out whatever branch triggered the event
 2. runs eslint and prettier (using our configerations) in the source directory
-3. If any errors are found, the action will try to correct them automatically and create a serperate commit
+3. If any errors are found, the action will try to correct them automatically and create a separate commit
 
 
 ### Diagram of pipeline
-![picture of pipline](cse110-sp21-group12/admin/cipipeline/phase1.png)
+![picture of pipeline](cse110-sp21-group12/admin/cipipeline/phase1.png)
 
 
 ### Things to do
 - We tried [codefactor.io](codefactor.io) to get out code graded, but we are running into problems where complains about our style that we defined in our prettier and eslint. Either we:
-  -  try to configure codefactor with our own stlying (not sure if possible)
-  -  change our stlying to match what codefactor likes (not ideal)
+  -  try to configure codefactor with our own styling (not sure if possible)
+  -  change our styling to match what codefactor likes (not ideal)
   -  look for other checkers (websites such as [codeacy](codeacy.com/pricing)), possibly [codeclimate](codeclimate.com)
 - Implement some unit testing framework such as [jestjs.io](jestjs.io)
