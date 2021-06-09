@@ -21,13 +21,13 @@ Here is a reference to our [README](https://github.com/cse110-sp21-group12/cse11
   - ISSUE_TEMPLATE/ - _Create templates for Github issues_
   - workflows/ - _Code to generate jsDocs_
 - admin/
-  - branding/ _Team photos and bullet journal features_
-  - cipipline/ _CI/CD Pipeline_
-  - meetings/ _All standup and meeting notes_
-  - misc/ _Team rules and signature_
-  - videos/ _Team status and intro videos_
-- mil-notes/ _How-to notes for implementation and misc_
-- source/ _Source code for Bullet Journal_
+  - branding/ - _Team photos and bullet journal features_
+  - cipipline/ - _CI/CD Pipeline_
+  - meetings/ - _All standup and meeting notes_
+  - misc/ - _Team rules and signature_
+  - videos/ - _Team status and intro videos_
+- mil-notes/ - _How-to notes for implementation and misc_
+- source/ - _Source code for Bullet Journal_
   - DailyOverview/ - _All code for daily overview page_
   - Images/ - _Images used for code_
   - Index/ - _Code for index page_
@@ -37,8 +37,8 @@ Here is a reference to our [README](https://github.com/cse110-sp21-group12/cse11
   - Backend/ - _Code for backend functions_
   - Tests/ - _Code for testing functions_
 - specs/
-  - adr/
-  - brainstorm/
+  - adr/ - _ADR documentations_
+  - brainstorm/ - _Brainstorm on Miro Board_
   - interface/
-    - UI/
-    - wireframes/
+    - UI/ - _UI design on Adobe XD_
+    - wireframes/ - _Wireframes on Figma_
